@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ambitious AI (更有野心地使用 AI)"
+  short_description: "通过深度、高度、广度三维框架重塑任务并深挖落地，拒绝表层角色扮演与低维交付"
+  default_prompt: "使用 $ambitious-ai 从深度（原始数据与外部验证）、高度（L1-L4 目标阶梯）和广度（跨学科方法）重新审视并推进当前任务。"
+
+policy:
+  allow_implicit_invocation: true
