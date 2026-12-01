@@ -1,17 +1,17 @@
-# Ambitious AI (`更有野心地使用 AI`)
+# Ambitious AI
 
 An open Agent Skill for **GitHub Copilot**, **Cursor**, **Codex**, **Claude Code**, and other `SKILL.md`-compatible coding agents.
 
-Reframe and execute non-trivial tasks beyond mere execution speed across three orthogonal dimensions:
+Reframe and execute non-trivial tasks beyond mere execution speed across three orthogonal dimensions—inspired by Felix Rieseberg's [*How to be more ambitious: A tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/):
 
-- **Depth (`深度`)**: Start from raw, undigested inputs, apply real domain instruments, and verify outcomes via an independent outside judge instead of superficial persona roleplay.
-- **Altitude (`高度`)**: Climb from artifact completion (`L1`) to problem discovery (`L2`), decision support (`L3`), or ongoing mechanism redesign (`L4`).
-- **Range (`广度`)**: Reframe deliverable nouns into outcome-oriented verbs and apply concrete methods from 2–3 outside disciplines.
+- **Depth**: Start from raw, undigested inputs, apply real domain instruments, falsify existing assumptions, and verify outcomes via an independent outside judge instead of superficial persona roleplay.
+- **Altitude**: Question whether the requested artifact is the highest-ROI goal, climbing from deliverable completion (`L1`) to problem discovery (`L2`), decision support (`L3`), or ongoing mechanism redesign (`L4`).
+- **Range**: Reframe deliverable nouns into outcome-oriented verbs and operationalize concrete methods from 2–3 outside disciplines.
 
 ## Structure
 
-- [`skills/ambitious-ai/SKILL.md`](./skills/ambitious-ai/SKILL.md) — Core skill instructions, guardrails, and routing protocols
-- [`skills/ambitious-ai/references/templates-and-cases.md`](./skills/ambitious-ai/references/templates-and-cases.md) — Copy-pasteable bilingual prompt templates and benchmark case walkthroughs
+- [`skills/ambitious-ai/SKILL.md`](./skills/ambitious-ai/SKILL.md) — Core skill instructions, failure-mode gotchas, dimension routing, output templates, and validation loop
+- [`skills/ambitious-ai/references/templates-and-cases.md`](./skills/ambitious-ai/references/templates-and-cases.md) — Reusable prompt templates and before/after benchmark case walkthroughs
 - [`skills/ambitious-ai/agents/openai.yaml`](./skills/ambitious-ai/agents/openai.yaml) — Agent interface metadata
 
 ## Installation
