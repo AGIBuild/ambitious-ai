@@ -12,7 +12,7 @@ Built for high-leverage **Software Architecture Design**, **Product & Workflow D
 
 Designed with progressive disclosure so the core prompt stays compact while deep domain references load only on demand:
 
-- [`skills/ambitious-ai/SKILL.md`](./skills/ambitious-ai/SKILL.md) — Core `Altitude -> Range -> Depth` engine, 7 failure-mode gotchas, mode/archetype routing, evidence ledger, and verification gate
+- [`skills/ambitious-ai/SKILL.md`](./skills/ambitious-ai/SKILL.md) — Core `Altitude -> Range -> Depth` engine, 9 failure-mode gotchas, mode/archetype routing, tool-verified evidence ledger, and verification gate
 - [`skills/ambitious-ai/references/archetypes.md`](./skills/ambitious-ai/references/archetypes.md) — Specialized playbooks (`L1–L4` ladders, raw inputs, 10x probes, outside judges, pre-mortems, and output skeletons) for Software Architecture Design, Product & Workflow Design, Tech & Business Exploration, and Root-Cause Analysis
 - [`skills/ambitious-ai/references/cross-domain-atlas.md`](./skills/ambitious-ai/references/cross-domain-atlas.md) — Structural isomorphism atlas mapping 10 core problem patterns to proven outside disciplines, concrete mechanisms, and analogy boundaries
 - [`skills/ambitious-ai/references/templates-and-cases.md`](./skills/ambitious-ai/references/templates-and-cases.md) — Copy-pasteable prompt templates and before/after benchmark cases across all four work archetypes

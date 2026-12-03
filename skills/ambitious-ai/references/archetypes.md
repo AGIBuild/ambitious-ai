@@ -1,6 +1,13 @@
 # Work Archetypes — Specialized Playbooks
 
-Load only the section that matches the active task. Use these playbooks to ground **Altitude**, **Range**, and **Depth** in concrete inputs, instruments, outside judges, and output structures.
+Read **only** the section matching the active task (use the line ranges below). Cut cross-section repetition, weave cross-domain mechanisms into options, and declare **one #1 deciding crux**—while retaining every concrete defect, subgroup stat, vendor caveat, and hard SLA from primary inputs.
+
+| Section | Archetype | Line Range |
+| :--- | :--- | :--- |
+| 1 | Software Architecture Design | `14–73` |
+| 2 | Product & Workflow Solution Design | `74–132` |
+| 3 | Technology & Business Exploration | `133–186` |
+| 4 | Root-Cause & Strategic Analysis | `187–219` |
 
 ---
 
@@ -56,10 +63,10 @@ Use for system design, service/module boundaries, API/protocol design, data mode
 | Migration & reversibility | ... | ... | ... |
 
 ## Deciding Crux, Pre-Mortem & Outside Judge
-- **Crux:** [1–2 assumptions that determine the winning option]
-- **Pre-mortem (2–3 concrete failure chains):** [Trigger -> propagation -> user/data impact -> structural mitigation]
-- **Outside judge:** [Exact spike, benchmark, invariant test, or shadow run to execute next]
-- **Evidence ledger:** Verified / Inferred / Assumed
+- **#1 Crux (highest VoI):** [Single decisive assumption that determines the winning option; optional #2 only if strictly independent]
+- **Pre-mortem (2–3 distinct failure chains):** [Trigger -> propagation -> impact -> structural mitigation; do not repeat table risks]
+- **Outside judge:** [Exact spike, benchmark, invariant test, or shadow run—execute directly if local code/runtime permits]
+- **Evidence gaps (compact ledger):** Verified sources/commands (1 line) | Key inferences | Unverified assumptions that could flip the choice
 ```
 
 ---
@@ -115,10 +122,10 @@ Use for feature design, UX/interaction flows, AI-native product workflows, prici
 | Unit economics & build cost | ... | ... | ... |
 
 ## Crux, Pre-Mortem & Validation Plan
-- **Crux:** [Riskiest user-value, usability, or economic assumption]
-- **Pre-mortem (2–3 adoption/trust failure chains):** [...]
+- **#1 Crux (highest VoI):** [Single riskiest user-value, usability, or economic assumption]
+- **Pre-mortem (2–3 distinct adoption/trust failure chains):** [Do not repeat earlier option risks]
 - **Outside judge & kill criteria:** [Cheapest prototype/trial + numeric pass/fail threshold]
-- **Evidence ledger:** Verified / Inferred / Assumed
+- **Evidence gaps (compact ledger):** Verified sources/calculations (1 line) | Key inferences | Unverified assumptions that could flip the choice
 ```
 
 ---
@@ -169,10 +176,10 @@ Use for technology evaluation, build-vs-buy, unfamiliar domain mapping, product/
 | [Primary source / benchmark] | Supports / Contradicts / Neutral | ... | ... |
 
 ## Hostile Audit, Decisive Experiment & Recommendation
-- **Short-seller critique of leading bet:** [Strongest disconfirming case]
-- **Crux:** [Single unknown with highest Value of Information]
-- **Decisive MVE (Outside Judge):** [Cheapest spike/test + exact pass/fail threshold]
-- **Evidence ledger:** Verified / Inferred / Assumed
+- **Short-seller critique of leading bet:** [Strongest disconfirming case + physical/security limits]
+- **#1 Crux (single highest-VoI unknown):** [Exact #1 question whose answer flips the decision; rank others explicitly below it if needed]
+- **Decisive MVE (Outside Judge):** [Cheapest spike/test within budget + exact numeric pass/fail thresholds]
+- **Evidence gaps (compact ledger):** Verified sources (1 line) | Key inferences | Assumed vendor/unmeasured claims
 ```
 
 ---
@@ -203,8 +210,10 @@ Use for business/product metric diagnostics, churn/conversion attribution, perfo
 ## Quantitative Evidence & Sensitivity
 - Key metrics, effect sizes, confidence bounds, and cohort/segment splits: [...]
 
-## Altitude Recommendation (`L2/L3/L4`)
+## Altitude Recommendation & Validation
+- Recommended scope (plain-language level + rationale; no unexplained `L1–L4` codes)
 - Top 3 urgent decisions (Option | Expected Benefit | Cost | Risk | Reversibility)
 - Mechanism upgrade (if recurring): [Continuous loop + historical backtest criteria]
-- **Outside judge & Evidence ledger:** [Script/test/backtest results | Verified / Inferred / Assumed]
+- **#1 Crux & non-redundant Pre-mortem:** [Single decisive causal/operational unknown + 2 distinct failure chains]
+- **Outside judge & compact Evidence ledger:** [Exact script/command & statistical test run | Unresolved confounders/assumptions]
 ```
