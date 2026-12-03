@@ -1,7 +1,7 @@
 interface:
   display_name: "Ambitious AI"
-  short_description: "Push tasks beyond speed via Depth, Altitude, and Range"
-  default_prompt: "Use $ambitious-ai to reframe and execute this task with deeper methods, higher-leverage altitude, or cross-disciplinary approaches."
+  short_description: "Elevate design, exploration, and analysis via Altitude, Range, and Depth"
+  default_prompt: "Use $ambitious-ai to reframe and stress-test this architecture design, product solution, exploration, or analysis across Altitude, Range, and Depth."
 
 policy:
   allow_implicit_invocation: true

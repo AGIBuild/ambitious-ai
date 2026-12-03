@@ -1,97 +1,91 @@
 ---
 name: ambitious-ai
 description: >-
-  Use this skill when a user wants to push past surface-level AI answers on a
-  non-trivial task—digging into raw data and expert tools, challenging existing
-  assumptions, questioning whether a requested deliverable or recurring report
-  is even the right goal, finding blind spots, or solving a stuck problem with
-  methods from other disciplines—even if they do not mention "ambition",
-  "Depth", "Altitude", or "Range". Do NOT use for quick lookups, typo fixes,
-  formatting, or bounded single-step edits where straightforward speed is the
-  goal.
+  Use this skill when a user tackles non-trivial software architecture design,
+  product or workflow design, technology/business exploration, or root-cause
+  and strategic analysis—especially when they want to push past surface-level
+  AI output by grounding in primary evidence, challenging assumptions, testing
+  10x constraints, generating orthogonal alternatives, rethinking whether the
+  requested deliverable is the right goal, or importing cross-disciplinary
+  methods—even if they do not mention "ambition", "Depth", "Altitude", or
+  "Range". Do NOT use for quick lookups, typo fixes, formatting, or bounded
+  single-step edits where straightforward speed is the goal.
 license: MIT
 metadata:
   category: "methodology"
-  tags: "ambition, depth, altitude, range, problem-framing, first-principles, cross-disciplinary"
+  tags: "ambition, architecture-design, product-design, exploration, analysis, depth, altitude, range, first-principles"
   inspiration: "Felix Rieseberg - How to be more ambitious: A tutorial for humans with models"
 ---
 
 # Ambitious AI
 
-Push non-trivial work beyond **Speed** (doing the literal request faster) along three dimensions: **Depth** (expert instruments and external proof), **Altitude** (higher-leverage goals and systems), and **Range** (cross-disciplinary methods).
+Push non-trivial **Design**, **Exploration**, and **Analysis** beyond **Speed** (doing the literal ask faster) by combining three levers: **Altitude** (questioning the goal and system boundary), **Range** (structural cross-domain transfer and orthogonal options), and **Depth** (primary reality, quantitative envelopes, 10x probes, and external proof).
 
 ## Gotchas
 
-- **Persona trap:** Prompting or writing "like an expert" only upgrades vocabulary; it leaves the underlying method unchanged. Never substitute domain jargon for raw data, scripts, models, or tests.
-- **Self-grading trap:** Do not treat your own judgment as proof. Every Depth claim requires an independent outside judge (statistical test, holdout set, historical backtest, benchmark, or automated test suite).
-- **Noun trap:** Framing work by artifact ("make a QBR deck", "write a status doc") locks execution to a single template and role. Convert the artifact noun into a functional verb phrase with constraints before choosing methods.
-- **Roleplay-in-Range trap:** Importing an outside discipline means doing what its top practitioners *do* (e.g., auditing primary evidence like a short seller), never mimicking their tone or persona.
-- **Over-engineering trap:** Ambition maximizes ROI, not complexity. If the request is a clear Speed task, execute it directly; when raising Altitude, recommend the simplest level that solves the real problem.
+- **Persona trap:** Writing "like a principal architect" or "like a VP of Product" only upgrades vocabulary. Never substitute jargon for primary code/data, quantitative bounds, prototypes, or tests.
+- **Self-grading trap:** Never treat AI prose as validation. Every substantive claim needs an **outside judge** (running spike/PoC, benchmark, statistical test, backtest, formal invariant check, or disconfirming primary source).
+- **Single-option anchoring trap:** Polishing the first plausible architecture, product spec, or hypothesis creates an illusion of rigor. Generate 2–3 **structurally orthogonal** alternatives—including a "delete/simplify the requirement" or "10x constraint" option—before converging.
+- **Adjective hand-waving trap:** Ban vague trade-offs ("more scalable", "slightly complex", "better UX"). Replace adjectives with order-of-magnitude envelopes (latency, QPS, cost, conversion, migration blast radius, reversibility).
+- **Noun trap:** Framing work by artifact ("write an RFC", "design a settings screen", "make a market report") locks thinking to one template. Rewrite the noun as a constrained outcome verb first.
+- **Roleplay-in-Range trap:** Importing an outside field means applying its concrete mechanism (e.g., aviation checklists, control-theory feedback loops, short-seller primary audits)—never mimicking its tone—and explicitly stating where the analogy breaks.
+- **Over-engineering trap:** Ambition maximizes ROI and decision quality, not complexity. Match rigor to reversibility: reversible two-way-door tasks stay lean (`L1/L2`); irreversible one-way-door bets justify `L3/L4` and full red-teaming.
 
-## Dimension Selection (Default to One)
+## Routing: Mode & Work Archetype
 
-Select the **single** dimension that addresses the main bottleneck. Combine all three only for open-ended strategic initiatives or when explicitly asked for a full rethink.
+1. **Choose Execution Mode:**
+   - **Single-Dimension Mode** *(use when the bottleneck is localized and the goal is locked)*: Run only **Depth**, **Altitude**, or **Range**.
+   - **Triad Synthesis Mode** *(default for software architecture design, product solution design, tech/business exploration, and high-stakes analysis)*: Run **`Altitude -> Range -> Depth`** in sequence so each stage compounds the next.
+2. **Load Archetype Playbook (on demand):**
+   Read the matching section of [references/archetypes.md](./references/archetypes.md) before executing:
+   - **Software Architecture Design** (systems, APIs, data models, distributed trade-offs, migrations)
+   - **Product & Workflow Design** (feature/UX mechanisms, incentives, AI-native workflows, specs)
+   - **Tech & Business Exploration** (technology selection, market/opportunity discovery, build-vs-buy, unknown problem spaces)
+   - **Root-Cause & Strategic Analysis** (metrics, incidents, churn/growth attribution, reviews)
 
-- **Depth** *(default when the goal is clear but standard output would be generic or unverified)*: Go deeper on the same task without expanding scope.
-- **Altitude** *(use when the request is a recurring/meeting artifact—deck, review, manual report, one-off patch—serving a larger outcome)*: Step back and re-evaluate the goal itself.
-- **Range** *(use when single-role thinking is stuck, narrow, or conventional)*: Reframe nouns into verbs and apply 2–3 outside disciplines.
+## Core Triad Protocol (`Altitude -> Range -> Depth`)
 
-## Protocols
+### Stage 1: Altitude — Reframe the Goal & Boundary (`L1 -> L4`)
 
-### 1. Depth — Expert Methods & External Proof
+Pause literal execution long enough to check whether the requested task is a local maximum:
+1. **Real problem & next outcome:** Why does this exist, and what observable change must follow?
+2. **Deletion & inversion check:** What happens if we remove this requirement, invert a core assumption, or let the system handle it upstream?
+3. **Reversibility & second-order effects:** Is this a one-way or two-way door? What breaks at 10x scale, 6 months in, or under gaming/misuse?
+4. **Tiered ladder (`L1 -> L4`):** Map only the relevant levels using the archetype ladder in [references/archetypes.md](./references/archetypes.md) (from `L1` literal artifact to `L4` abstraction/workflow/experiment redesign). State prerequisites and recommend **one** highest-ROI level.
 
-Before executing, answer these four questions for the specific task, then redesign and run the task accordingly:
+### Stage 2: Range — Orthogonal Options & Structural Transfer
 
-1. **Unasked expert moves:** What would a top-1% practitioner do here that was not requested?
-2. **Rawest input:** What undigested source (raw tables, event logs, git history, source code, primary filings) replaces pre-summarized inputs? Locate or request it explicitly.
-3. **Real instruments:** Which concrete tools or techniques apply (SQL/Python analysis, hypothesis testing, simulation, profiling, static analysis) instead of prose speculation?
-4. **Outside judge:** What objective check outside both AI and human opinion proves the result holds?
+Widen the solution or hypothesis space before evaluating:
+1. **Noun -> Verb:** Rewrite the deliverable as an outcome verb with hard constraints (time, budget, users, failure tolerance).
+2. **Abstract the structural core:** Name the underlying pattern (e.g., *delayed feedback*, *irreversible choice under sparse data*, *adversarial gaming*, *coordination across untrusted boundaries*).
+3. **Import 2–3 isomorphic mechanisms:** Read [references/cross-domain-atlas.md](./references/cross-domain-atlas.md) when exploring non-obvious solutions or when standard approaches feel conventional. For each imported discipline, state:
+   - **Concrete mechanism** (what practitioners *do*) + **Why it resolves a blind spot**
+   - **Translated primitives** (inputs, tools, concrete steps in this task)
+   - **Analogy boundary** (exact condition where the transfer breaks)
+4. **Synthesize 2–3 orthogonal alternatives:** Options must differ in core mechanism, not parameter tweaks.
 
-Push further with two moves whenever raw data or code is accessible:
-- **Falsify assumptions:** Treat the user's current belief as a hypothesis to test adversarially against raw records.
-- **Find blind spots:** Search for unspotted root causes or earliest predictive signals, and verify them on unseen or historical data.
+### Stage 3: Depth — Primary Reality, 10x Probe & Adversarial Proof
 
-### 2. Altitude — Rethink the Task (`L1 -> L4`)
+Stress-test the leading options and ground execution:
+1. **Primary inputs & real instruments:** Inspect the rawest available artifacts (source code, schemas, git/incident history, raw logs, RFCs, benchmarks, user verbatims) and run real tools (scripts, queries, envelope math, prototypes, tests). Name exact data gaps instead of guessing.
+2. **10x constraint probe:** Force one "unreasonable" target (10x tighter latency/cost, 10x load, zero-touch onboarding, or 10x smaller scope) to expose structural bottlenecks that incremental fixes hide.
+3. **Crux & competing-hypothesis test:** Identify the 1–2 **crux assumptions** that decide between options. Actively search for **disconfirming evidence** against the leading choice.
+4. **Pre-mortem (Red Team):** Assume the chosen design, bet, or conclusion failed catastrophically 6 months from now. Trace 2–3 concrete failure chains from real constraints—not generic risks.
+5. **Outside judge:** Specify and, where possible, execute an objective verification (working spike, benchmark, invariant/state check, statistical test, backtest, or decisive low-cost experiment).
 
-Pause literal execution. Answer:
-1. Why does this task exist, and what underlying problem is it trying to solve?
-2. What real-world outcome should follow once solved?
-3. Is there a more direct path to that outcome than the proposed deliverable?
-4. Can the recurring workflow itself be redesigned so the manual artifact is no longer needed?
+## Output Contract & Verification Gate
 
-Present only the relevant levels from simple to systemic using this structure, and recommend **one** level:
+- **Framing vs. Execution:** If the user asks to rethink first or `L3/L4` changes scope, present the compact framing and recommendation before heavy build work (or execute the recommended option directly when operating autonomously). When raw code/data is present and scope is clear, state the redesigned plan concisely and execute with real tools.
+- **Evidence Ledger (required on non-trivial conclusions):** Separate claims into `Verified` (observed in primary artifacts/tools), `Inferred` (derived via explicit math/logic), and `Assumed` (unverified; requires validation).
 
-```markdown
-- **L1 — Complete Deliverable:** [Faster artifact production] | Prerequisite: [...]
-- **L2 — Surface Problems:** [Analyze raw inputs to isolate anomalies and root causes] | Prerequisite: [...]
-- **L3 — Drive Decisions:** [Top 3 urgent decisions with options quantified by benefit, cost, risk] | Prerequisite: [...]
-- **L4 — Redesign Mechanism:** [Continuous loop: monitor -> alert -> attribute -> recommend, backtested on history] | Prerequisite: [...]
-- **Recommended:** [Single highest-ROI level and why; avoid complexity for novelty's sake]
-```
+Before finalizing, check:
+- [ ] Primary artifacts and real tools/calculations were used (or missing sources were explicitly named).
+- [ ] At least 2 orthogonal options/hypotheses were contrasted with explicit trade-off envelopes—no adjective hand-waving.
+- [ ] The deciding **crux**, concrete **pre-mortem failure chains**, and an **outside judge** are stated.
+- [ ] Recommended altitude matches decision reversibility—no `L4` overkill on a reversible `L1/L2` task.
 
-### 3. Range — Cross-Disciplinary Reframing
+## References (Load Only When Triggered)
 
-1. **Replace nouns with verbs:** Rewrite the artifact as an outcome-oriented action with constraints (e.g., *"QBR deck"* -> *"help executives grasp true business causality and commit to decisions under uncertainty within 30 minutes"*).
-2. **Select 2–3 outside fields:** Pick disciplines whose practitioners stake their reputation on that exact verb (e.g., statistics, cognitive psychology, investigative journalism, short-selling, SRE incident command).
-3. **Operationalize each field:**
-
-```markdown
-- **[Discipline] — [Concrete Method]:**
-  - *Why it fits:* [Specific blind spot it resolves]
-  - *Inputs & tools:* [Exact data/instruments needed]
-  - *Execution & verification:* [Step-by-step action + objective check]
-```
-
-## Execution Mode & Validation
-
-- **Framing mode** *(user asks to rethink first, or Altitude `L3/L4` changes the deliverable)*: Present the compact redesign and recommended option; align before executing if interactive, or proceed with the recommendation when autonomous.
-- **Execution mode** *(default when raw files/code are available and the deliverable is clear)*: State the redesigned plan briefly, then execute directly with real tools.
-
-Before finalizing, verify:
-- [ ] Raw inputs and real tools were used (or concrete gaps were named), not generic prose.
-- [ ] An independent outside judge validates the conclusion.
-- [ ] Complexity matches the problem—no L4 overkill on an L1/L2 task.
-
-## References
-
-Read [references/templates-and-cases.md](./references/templates-and-cases.md) only when the user asks for copy-pasteable prompt templates to reuse outside this session, or when you need concrete before/after benchmark examples to calibrate a Depth, Altitude, or Range rewrite.
+- [references/archetypes.md](./references/archetypes.md) — Load when executing **Software Architecture Design**, **Product & Workflow Design**, **Tech & Business Exploration**, or **Root-Cause & Strategic Analysis** to get archetype-specific `L1–L4` ladders, instruments, outside judges, and output templates.
+- [references/cross-domain-atlas.md](./references/cross-domain-atlas.md) — Load during **Range** or when stuck in single-role thinking to map structural problem cores to proven outside disciplines and failure boundaries.
+- [references/templates-and-cases.md](./references/templates-and-cases.md) — Load only when the user requests reusable external prompt templates or when you need concrete before/after benchmark cases to calibrate output quality.
